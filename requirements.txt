@@ -1,0 +1,27 @@
+# ==========================================
+# 1. Core Machine Learning & Deep Learning
+# ==========================================
+tensorflow>=2.10.0
+scikit-learn>=1.2.0
+
+# ==========================================
+# 2. Computer Vision & Landmark Extraction
+# ==========================================
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+
+# ==========================================
+# 3. Data Manipulation & Array Processing
+# ==========================================
+numpy>=1.23.0
+
+# ==========================================
+# 4. LLM Integration & Network Control
+# ==========================================
+google-generativeai>=0.4.0  # Dùng để gọi Gemini API (Cloud Path)
+requests>=2.31.0            # Dùng để đo Ping/Heartbeat mạng
+
+# ==========================================
+# 5. Utilities
+# ==========================================
+tqdm>=4.65.0

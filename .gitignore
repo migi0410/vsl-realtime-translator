@@ -1,0 +1,21 @@
+# Bỏ qua môi trường ảo (Virtual Environment)
+vsl_env/
+venv/
+env/
+
+# Bỏ qua thư mục chứa dữ liệu nặng (Video, Numpy)
+data/raw/
+data/raw_new/
+data/raw_merged/
+data/processed/
+
+# Bỏ qua các file Model nặng (Tránh lỗi giới hạn 100MB của GitHub)
+models/saved_models/*.h5
+models/saved_models/*.keras
+models/edge_models/*.gguf
+models/edge_models/*.bin
+
+# Bỏ qua các file rác của hệ thống và Python
+__pycache__/
+*.pyc
+.DS_Store
