@@ -1,13 +1,13 @@
 # ==========================================
 # 1. Core Machine Learning & Deep Learning
 # ==========================================
-tensorflow>=2.10.0
+tensorflow==2.15.0
 scikit-learn>=1.2.0
 
 # ==========================================
 # 2. Computer Vision & Landmark Extraction
 # ==========================================
-mediapipe>=0.10.0
+mediapipe==0.10.9
 opencv-python>=4.8.0
 
 # ==========================================
@@ -16,12 +16,18 @@ opencv-python>=4.8.0
 numpy>=1.23.0
 
 # ==========================================
-# 4. LLM Integration & Network Control
+# 4. LLM Integration & Network Control (Cloud + Edge)
 # ==========================================
-google-generativeai>=0.4.0  # Dùng để gọi Gemini API (Cloud Path)
-requests>=2.31.0            # Dùng để đo Ping/Heartbeat mạng
+google-generativeai>=0.4.0  # API gọi Gemini (Cloud Path)
+llama-cpp-python>=0.2.56    # Chạy mô hình Qwen GGUF (Edge Path)
+requests>=2.31.0            # Đo Ping/Heartbeat mạng
 
 # ==========================================
-# 5. Utilities
+# 5. Core Dependencies (Bắt buộc để chống xung đột)
 # ==========================================
-tqdm>=4.65.0
+protobuf==3.20.3            # Giữ hòa bình giữa TensorFlow và MediaPipe
+
+# ==========================================
+# 6. Utilities
+# ==========================================
+tqdm>=4.65.0                # Thanh tiến trình

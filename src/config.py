@@ -40,4 +40,4 @@ PEAK_PATIENCE = 5           # Số frame tối thiểu giữ được xác suấ
 MAX_LATENCY_MS = 500        # Nếu Ping LLM > 500ms -> Chuyển sang Edge LLM (Offline)
 
 # API Keys (Nên dùng biến môi trường trong thực tế)
-GEMINI_API_KEY = "AIzaSyBtBCA7S8T7rMLf45GnwlhjFmkPL4y0D6o"
+GEMINI_API_KEY = "your_gemini_api_key_here"
